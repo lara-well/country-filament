@@ -34,6 +34,10 @@
     "repositories": [
         {
             "type": "path",
+            "url": "../*"
+        },
+        {
+            "type": "path",
             "url": "../../mybaby-api/lara-well/*"
         }
     ],
